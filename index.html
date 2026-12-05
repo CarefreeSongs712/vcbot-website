@@ -10,7 +10,7 @@
     <meta property="og:site_name" content="墨染荷韵的中VBot站">
     <meta property="og:title" content="墨染荷韵的中VBot站">
     <meta property="og:description" content="基于自研 Mohobot 框架的 QQ AI 对话机器人，由洛天依等虚拟歌姬角色驱动，完全免费。">
-    <meta property="og:url" content="https://7121099.xyz/">
+    <meta property="og:url" content="https://111712.xyz/">
     <link rel="icon" href="favicon.ico?v=1" type="image/x-icon">
     <link rel="stylesheet" href="style.css?v=20261107">
     <style>
@@ -26,7 +26,7 @@
     <div class="vc-wrap">
         <header class="vc-up prx">
             <div class="vc-hero-banner">
-                <div class="vc-kicker"><span>MOHOBOT RUNTIME</span><span>UPD 2026年11月21日</span></div>
+                <div class="vc-kicker"><span>MOHOBOT RUNTIME</span><span>UPD 2026年12月6日</span></div>
                 <h1 class="vc-title vc-zoom">墨染荷韵的中VBot站</h1>
                 <p class="vc-sub vc-fly d1">拥有 AI 对话等诸多功能的 QQ 机器人</p>
                 <div class="vc-chips vc-fly d2">
@@ -47,12 +47,16 @@
                 </div>
             </div>
         </header>
+        <div class="vc-note vc-danger" id="migrateBar" style="display:none;margin-bottom:26px;">
+            📍 本站地址已迁移：请前往新站 <a href="https://111712.xyz/" target="_blank" rel="noreferrer" style="color:var(--label);font-weight:700;">111712.xyz</a>，旧地址 <strong>7121099.xyz</strong> 即将停用。
+        </div>
         <section class="vc-sec" id="notice">
             <div class="vc-sechead vc-up"><span class="vc-secnum">📢</span><h2 class="vc-sectitle">最新公告</h2><span class="vc-seclatin">NOTICE</span></div>
             <div class="vc-panel accent vc-up" style="margin-top:0;">
-                <div style="font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--label);">2026-11-21</div>
-                <h3 style="font-family:var(--display);font-size:20px;margin:8px 0 10px;font-weight:700;">状态页已更新</h3>
-                <p style="color:var(--muted);margin:0;">Bot 服务的实时状态页已更新：<a href="https://status.7121099.xyz/" target="_blank" rel="noreferrer" style="color:var(--label);font-weight:700;">status.7121099.xyz</a>。之后如果 Bot 没有响应，可以先打开状态页看看是否服务异常，再联系管理员。</p>
+                <div style="font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--label);">2026-12-06</div>
+                <h3 style="font-family:var(--display);font-size:20px;margin:8px 0 10px;font-weight:700;">网站地址变更：请使用新站 111712.xyz</h3>
+                <p style="color:var(--muted);margin:0 0 8px;">Bot 使用须知 / 介绍网站已更新至新地址：<a href="https://111712.xyz/" target="_blank" rel="noreferrer" style="color:var(--label);font-weight:700;">https://111712.xyz/</a>，请务必完整阅读完～</p>
+                <p style="color:var(--muted);margin:0;">旧地址 <strong>7121099.xyz</strong> 即将停用，请改用上方的新站。</p>
             </div>
             <div style="text-align:center;margin-top:16px;" class="vc-up">
                 <a href="notice.html" class="vc-chip" style="font-size:14px;padding:10px 22px;background:linear-gradient(135deg,var(--cyan-deep),var(--cyan));color:#fff;border:none;">查看全部公告 →</a>
@@ -319,7 +323,7 @@
         </section>
 
         <footer class="vc-foot">
-            <p><span class="hl">墨染荷韵的中VBot站</span> &nbsp;/&nbsp; LAST UPDATE 2026年11月21日</p>
+            <p><span class="hl">墨染荷韵的中VBot站</span> &nbsp;/&nbsp; LAST UPDATE 2026年12月6日</p>
             <p>感谢各位的支持 ♥</p>
         </footer>
     </div>
@@ -345,6 +349,10 @@
 
   var logo = document.getElementById('vcLogo');
   if (logo) logo.addEventListener('click', function(){ window.scrollTo({top:0}); });
+
+  // 迁移提示只给旧站看：新站 111712.xyz 上不显示
+  var bar = document.getElementById('migrateBar');
+  if (bar && location.hostname !== '111712.xyz') bar.style.display = '';
 
   var toTop = document.getElementById('toTop');
   if (toTop) {
